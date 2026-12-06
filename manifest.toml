@@ -7,7 +7,7 @@ name = "Wishlist"
 description.en = "Wishlist that you can share with your friends and family."
 description.fr = "Liste de souhaits que vous pouvez partager avec vos amis et votre famille."
 
-version = "0.69.0~ynh2"
+version = "0.70.0~ynh1"
 
 maintainers = ["CodeShakingSheep"]
 
@@ -48,8 +48,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/cmintey/wishlist/archive/refs/tags/v0.69.0.tar.gz"
-    sha256 = "f39c07db0f7a8467372bfcfdd7f5d59c035a9bd4e522996db17509bde005059c"
+    url = "https://github.com/cmintey/wishlist/archive/refs/tags/v0.70.0.tar.gz"
+    sha256 = "69681adfa9201b2a538cd26b8f58bda51b4d57642f8ff9dd2489dd422163a478"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
