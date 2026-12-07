@@ -20,7 +20,6 @@ chown -R "$app:www-data" "$install_dir"
 #=================================================
 # RESTORE PNPM
 #=================================================
-
 ynh_script_progression "Reinstalling pnpm..."
 
 PNPM_VERSION=$(sed -n 's/.*"packageManager":\s*"pnpm@\([^"]*\)".*/\1/p' $install_dir/package.json)

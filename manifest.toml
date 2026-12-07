@@ -60,7 +60,6 @@ ram.runtime = "50M"
     main.url = "/"
 
     [resources.ports]
-    main.default = 3000
 
     [resources.nodejs]
     version = "24"
