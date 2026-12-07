@@ -4,8 +4,8 @@ packaging_format = 2
 
 id = "wishlist"
 name = "Wishlist"
-description.en = "Wishlist that you can share with your friends and family"
-description.fr = "Liste de souhaits que vous pouvez partager avec vos amis et votre famille"
+description.en = "Share wishlist with your friends and family"
+description.fr = "Partager des istes de souhaits avec vos amis et votre famille"
 
 version = "0.69.0~ynh2"
 
@@ -60,10 +60,6 @@ ram.runtime = "50M"
     main.url = "/"
 
     [resources.ports]
-    main.default = 3000
-
-    [resources.apt]
-    packages = "nginx"
 
     [resources.nodejs]
     version = "24"
