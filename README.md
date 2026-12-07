@@ -8,7 +8,7 @@ It shall NOT be edited by hand.
   Wishlist, packaged for YunoHost
 </h1>
 
-Wishlist that you can share with your friends and family.
+Wish list that you can share with your friends and family.
 
 [![Version: 0.70.0~ynh1](https://img.shields.io/badge/Version-0.70.0~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/wishlist/)
 
