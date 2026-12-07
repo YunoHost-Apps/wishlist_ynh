@@ -4,7 +4,7 @@ packaging_format = 2
 
 id = "wishlist"
 name = "Wishlist"
-description.en = "Wishlist that you can share with your friends and family."
+description.en = "Wish list that you can share with your friends and family."
 description.fr = "Liste de souhaits que vous pouvez partager avec vos amis et votre famille."
 
 version = "0.70.0~ynh1"
