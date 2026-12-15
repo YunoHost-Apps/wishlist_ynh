@@ -7,7 +7,7 @@ name = "Wishlist"
 description.en = "Share wishlist with your friends and family"
 description.fr = "Partager des istes de souhaits avec vos amis et votre famille"
 
-version = "0.69.0~ynh3"
+version = "0.70.0~ynh2"
 
 maintainers = ["CodeShakingSheep"]
 
