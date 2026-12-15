@@ -4,3 +4,4 @@ test_format = 1.0
 
 [default]
 
+test_upgrade_from.0a9b2dfe3156a4e16a9d115685772e41870f2e87.name = "Upgrade from 0.70.0~1"
