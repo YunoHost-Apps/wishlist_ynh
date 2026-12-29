@@ -4,5 +4,7 @@
 # COMMON VARIABLES AND CUSTOM HELPERS
 #=================================================
 
-version="v0.69.0"
-sha="f39c07db0f7a8467372bfcfdd7f5d59c035a9bd4e522996db17509bde005059c"
+myynh_declare_vars_from_manifest() {
+    version=$(cat "$YNH_APP_BASEDIR/manifest.toml" | toml_to_json | jq '.version' -r | cut -d~ -f1)
+    sha=$(cat "$YNH_APP_BASEDIR/manifest.toml" | toml_to_json | jq '.resources.sources.main.sha256' -r)
+}
